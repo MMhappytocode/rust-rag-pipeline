@@ -1,0 +1,13 @@
+[package]
+name = "rust-rag"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dotenvy = "0.15.7"
+pdf-extract = "0.12.1"
+quick-xml = "0.42.0"
+reqwest = { version = "0.13.5", features = ["json"] }
+serde = { version = "1.0.230", features = ["derive"] }
+tokio = { version = "1.54.1", features = ["full"] }
+zip = "9.9.0"
